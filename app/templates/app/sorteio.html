@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorteador de Filmes</title>
+
+  <!-- Fonte elegante -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      background: linear-gradient(135deg,#090909,#1a1a1a,#000);
+      color:#f5f5f5;
+      font-family:'Roboto',sans-serif;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      overflow:hidden;
+    }
+
+    .container{
+      width:420px;
+      background:rgba(20,20,20,.92);
+      border:2px solid #c9a227;
+      border-radius:20px;
+      padding:45px;
+      text-align:center;
+      box-shadow:0 0 30px rgba(201,162,39,.35);
+      position:relative;
+    }
+
+    .container::before{
+      content:'';
+      position:absolute;
+      top:-2px;
+      left:-2px;
+      right:-2px;
+      bottom:-2px;
+      border-radius:20px;
+      background:linear-gradient(45deg,#c9a227,transparent,#c9a227);
+      z-index:-1;
+      opacity:.4;
+    }
+
+    .icon{
+      font-size:60px;
+      margin-bottom:20px;
+    }
+
+    h1{
+      font-family:'Cinzel',serif;
+      font-size:2rem;
+      color:#f4d35e;
+      margin-bottom:15px;
+      letter-spacing:1px;
+    }
+
+    p{
+      color:#d6d6d6;
+      font-size:1rem;
+      margin-bottom:35px;
+      line-height:1.6;
+    }
+
+    .btn{
+      width:100%;
+      padding:15px;
+      border:none;
+      border-radius:12px;
+      font-size:1rem;
+      font-weight:600;
+      cursor:pointer;
+      transition:.3s;
+      margin-bottom:15px;
+    }
+
+    .btn-primary{
+      background:#c9a227;
+      color:#111;
+    }
+
+    .btn-primary:hover{
+      background:#f4d35e;
+      transform:translateY(-2px);
+      box-shadow:0 0 20px rgba(244,211,94,.45);
+    }
+
+    .btn-secondary{
+      background:transparent;
+      color:#f4d35e;
+      border:1px solid #c9a227;
+    }
+
+    .btn-secondary:hover{
+      background:#c9a227;
+      color:#111;
+      transform:translateY(-2px);
+    }
+
+    .footer{
+      margin-top:20px;
+      color:#888;
+      font-size:.85rem;
+    }
+
+    @media (max-width:480px){
+      .container{
+        width:90%;
+        padding:35px 25px;
+      }
+
+      h1{
+        font-size:1.6rem;
+      }
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="container">
+    <div class="icon">🎬</div>
+
+```
+<h1>Sorteador de Filmes</h1>
+
+<p>
+  Descubra um vencedor do Oscar de forma aleatória e mergulhe na magia do cinema.
+</p>
+
+<form method="post">
+  {% csrf_token %}
+  <button type="submit" class="btn btn-primary">
+    🎲 Sortear filme
+  </button>
+</form>
+
+<a href="{% url 'historico' %}">
+  <button type="button" class="btn btn-secondary">
+    📜 Ver histórico
+  </button>
+</a>
+
+<div class="footer">
+  Cinema Collection • Academy Awards
+</div>
+```
+
+  </div>
+
+</body>
+</html>

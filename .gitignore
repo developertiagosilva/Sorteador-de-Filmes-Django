@@ -1,0 +1,64 @@
+# Ambiente virtual
+
+.venv/
+venv/
+env/
+
+# Banco de dados SQLite
+
+db.sqlite3
+db.sqlite3-journal
+
+# Cache do Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Distribuição / empacotamento
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Arquivos de ambiente
+
+.env
+.env.*
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# Arquivos do sistema
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Cobertura de testes
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Mypy
+
+.mypy_cache/
+
+# Ruff
+
+.ruff_cache/
+
+# Arquivos temporários
+
+*.tmp
+*.swp
